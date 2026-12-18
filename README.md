@@ -9,6 +9,7 @@ Each game's files start with the game's name.
 - Support: https://nevzathipertek.github.io/nopanic-support.html
 - Privacy policy: https://nevzathipertek.github.io/nopanic-privacy.html
   (the old address https://nevzathipertek.github.io/privacy.html forwards to it)
+- Terms of service: https://nevzathipertek.github.io/nopanic-terms.html
 
 ## PONY Farm
 
