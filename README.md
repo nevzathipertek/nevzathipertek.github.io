@@ -17,6 +17,12 @@ Each game's files start with the game's name.
 - Privacy policy: https://nevzathipertek.github.io/pony-privacy.html
 - Terms of service: https://nevzathipertek.github.io/pony-terms.html
 
+## INGRA
+
+- Support: https://nevzathipertek.github.io/ingra-support.html
+- Privacy policy: https://nevzathipertek.github.io/ingra-privacy.html
+- Terms of service: https://nevzathipertek.github.io/ingra-terms.html
+
 ## All games
 
 - Home (list of games): https://nevzathipertek.github.io/
